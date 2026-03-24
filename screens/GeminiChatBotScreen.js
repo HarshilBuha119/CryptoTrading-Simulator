@@ -9,9 +9,9 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { T } from "../theme";
 
 const { width: W } = Dimensions.get("window");
-const OPENROUTER_API_KEY = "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";
+const OPENROUTER_API_KEY = "";
 const OPENROUTER_ENDPOINT = "https://openrouter.ai/api/v1/chat/completions";
-const COHERE_API_KEY = "gobWynVh2p7RXRqbdLz6JWy2bd5PimCHh5SGCqUA";
+const COHERE_API_KEY = "";
 const COHERE_EMBED_ENDPOINT = "https://api.cohere.ai/v1/embed";
 const BINANCE_API = "https://api.binance.com/api/v3";
 const COINGECKO_API = "https://api.coingecko.com/api/v3";
